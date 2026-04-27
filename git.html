@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Git/GitHub - Programação Descomplicada</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <div>
+          <p class="eyebrow">Guia para iniciantes</p>
+          <h1>Programação Descomplicada</h1>
+        </div>
+        <nav class="main-nav">
+          <a href="index.html">Início</a>
+          <a href="html.html">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="js.html">JavaScript</a>
+          <a href="git.html" class="active">Git/GitHub</a>
+          <a href="recursos.html">Recursos</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section container">
+        <h2>Git e GitHub</h2>
+        <p>Git guarda versões do código no seu computador. GitHub compartilha projetos online e facilita colaboração.</p>
+
+        <h3>Comandos essenciais</h3>
+        <div class="grid info-grid">
+          <article class="card">
+            <h3>Inicialização</h3>
+            <pre><code>git init
+git config --global user.name "Seu Nome"
+git config --global user.email "seu@email.com"</code></pre>
+          </article>
+          <article class="card">
+            <h3>Trabalhando com arquivos</h3>
+            <pre><code>git add .
+git commit -m "Mensagem do commit"
+git status
+git log</code></pre>
+          </article>
+          <article class="card">
+            <h3>GitHub</h3>
+            <pre><code>git remote add origin https://github.com/usuario/repo.git
+git push -u origin main
+git pull origin main</code></pre>
+          </article>
+        </div>
+
+        <h3>Exercícios</h3>
+        <div class="exercise">
+          <h4>Exercício 1: Configure o Git</h4>
+          <p>Configure seu nome e email no Git.</p>
+          <details>
+            <summary>Ver resposta</summary>
+            <pre><code>git config --global user.name "João Silva"
+git config --global user.email "joao@email.com"</code></pre>
+          </details>
+        </div>
+
+        <div class="exercise">
+          <h4>Exercício 2: Faça seu primeiro commit</h4>
+          <p>Adicione todos os arquivos e faça um commit.</p>
+          <details>
+            <summary>Ver resposta</summary>
+            <pre><code>git add .
+git commit -m "Primeiro commit"</code></pre>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 Programação Descomplicada</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

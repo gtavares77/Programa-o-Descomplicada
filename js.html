@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript - Programação Descomplicada</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <div>
+          <p class="eyebrow">Guia para iniciantes</p>
+          <h1>Programação Descomplicada</h1>
+        </div>
+        <nav class="main-nav">
+          <a href="index.html">Início</a>
+          <a href="html.html">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="js.html" class="active">JavaScript</a>
+          <a href="git.html">Git/GitHub</a>
+          <a href="recursos.html">Recursos</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section container">
+        <h2>JavaScript: comportamento</h2>
+        <p>JavaScript faz o site responder a ações do usuário, como cliques e formulários.</p>
+
+        <h3>Variáveis e funções</h3>
+        <div class="grid info-grid">
+          <article class="card">
+            <h3>Variáveis</h3>
+            <pre><code>let nome = 'João';
+const idade = 25;
+var ativo = true;
+
+console.log('Olá, ' + nome);</code></pre>
+          </article>
+          <article class="card">
+            <h3>Funções</h3>
+            <pre><code>function saudacao(nome) {
+  return 'Olá, ' + nome + '!';
+}
+
+console.log(saudacao('Maria'));</code></pre>
+          </article>
+          <article class="card">
+            <h3>Eventos</h3>
+            <pre><code>document.getElementById('botao')
+  .addEventListener('click', function() {
+    alert('Botão clicado!');
+  });</code></pre>
+          </article>
+        </div>
+
+        <h3>Exercícios</h3>
+        <div class="exercise">
+          <h4>Exercício 1: Crie uma função</h4>
+          <p>Crie uma função que receba dois números e retorne a soma.</p>
+          <details>
+            <summary>Ver resposta</summary>
+            <pre><code>function soma(a, b) {
+  return a + b;
+}
+
+console.log(soma(5, 3)); // 8</code></pre>
+          </details>
+        </div>
+
+        <div class="exercise">
+          <h4>Exercício 2: Manipule o DOM</h4>
+          <p>Mude o texto de um elemento quando um botão for clicado.</p>
+          <details>
+            <summary>Ver resposta</summary>
+            <pre><code>const botao = document.getElementById('meuBotao');
+const texto = document.getElementById('meuTexto');
+
+botao.addEventListener('click', function() {
+  texto.textContent = 'Texto alterado!';
+});</code></pre>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 Programação Descomplicada</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

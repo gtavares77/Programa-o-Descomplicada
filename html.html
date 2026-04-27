@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML - Programação Descomplicada</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <div>
+          <p class="eyebrow">Guia para iniciantes</p>
+          <h1>Programação Descomplicada</h1>
+        </div>
+        <nav class="main-nav">
+          <a href="index.html">Início</a>
+          <a href="html.html" class="active">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="js.html">JavaScript</a>
+          <a href="git.html">Git/GitHub</a>
+          <a href="recursos.html">Recursos</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section container">
+        <h2>HTML: estrutura da página</h2>
+        <p>HTML define o conteúdo do seu site. Ele usa tags para criar títulos, parágrafos, links e imagens.</p>
+
+        <h3>Tags essenciais</h3>
+        <div class="grid info-grid">
+          <article class="card">
+            <h3>Estrutura básica</h3>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-BR"&gt;
+  &lt;head&gt;
+    &lt;title&gt;Meu Site&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Título&lt;/h1&gt;
+    &lt;p&gt;Parágrafo.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+          </article>
+          <article class="card">
+            <h3>Listas</h3>
+            <pre><code>&lt;ul&gt;
+  &lt;li&gt;Item 1&lt;/li&gt;
+  &lt;li&gt;Item 2&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;Primeiro&lt;/li&gt;
+  &lt;li&gt;Segundo&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+          </article>
+          <article class="card">
+            <h3>Links e imagens</h3>
+            <pre><code>&lt;a href="https://exemplo.com"&gt;Link&lt;/a&gt;
+
+&lt;img src="imagem.jpg" alt="Descrição"&gt;</code></pre>
+          </article>
+        </div>
+
+        <h3>Exercícios</h3>
+        <div class="exercise">
+          <h4>Exercício 1: Crie uma página simples</h4>
+          <p>Crie um arquivo HTML com um título "Minha Primeira Página" e um parágrafo dizendo "Olá, mundo!".</p>
+          <details>
+            <summary>Ver resposta</summary>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;Minha Primeira Página&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Minha Primeira Página&lt;/h1&gt;
+    &lt;p&gt;Olá, mundo!&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+          </details>
+        </div>
+
+        <div class="exercise">
+          <h4>Exercício 2: Adicione uma lista</h4>
+          <p>Adicione uma lista não ordenada com 3 itens sobre suas comidas favoritas.</p>
+          <details>
+            <summary>Ver resposta</summary>
+            <pre><code>&lt;ul&gt;
+  &lt;li&gt;Pizza&lt;/li&gt;
+  &lt;li&gt;Hambúrguer&lt;/li&gt;
+  &lt;li&gt;Sushi&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 Programação Descomplicada</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

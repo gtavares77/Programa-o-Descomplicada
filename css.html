@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS - Programação Descomplicada</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <div>
+          <p class="eyebrow">Guia para iniciantes</p>
+          <h1>Programação Descomplicada</h1>
+        </div>
+        <nav class="main-nav">
+          <a href="index.html">Início</a>
+          <a href="html.html">HTML</a>
+          <a href="css.html" class="active">CSS</a>
+          <a href="js.html">JavaScript</a>
+          <a href="git.html">Git/GitHub</a>
+          <a href="recursos.html">Recursos</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section container">
+        <h2>CSS: aparência e estilo</h2>
+        <p>CSS controla cores, fontes, espaços e layout. Com ele você deixa o site bonito e fácil de ler.</p>
+
+        <h3>Seletores e propriedades básicas</h3>
+        <div class="grid info-grid">
+          <article class="card">
+            <h3>Cores e fontes</h3>
+            <pre><code>body {
+  background: #f4f7fc;
+  color: #1f2937;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #2563eb;
+  font-size: 2rem;
+}</code></pre>
+          </article>
+          <article class="card">
+            <h3>Margens e padding</h3>
+            <pre><code>.container {
+  margin: 0 auto;
+  padding: 20px;
+  max-width: 1200px;
+}
+
+.box {
+  margin-bottom: 20px;
+  padding: 15px;
+}</code></pre>
+          </article>
+          <article class="card">
+            <h3>Flexbox básico</h3>
+            <pre><code>.flex-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item {
+  flex: 1;
+}</code></pre>
+          </article>
+        </div>
+
+        <h3>Exercícios</h3>
+        <div class="exercise">
+          <h4>Exercício 1: Estilize um título</h4>
+          <p>Faça um h1 com cor azul, fonte maior e centralizado.</p>
+          <details>
+            <summary>Ver resposta</summary>
+            <pre><code>h1 {
+  color: blue;
+  font-size: 2.5rem;
+  text-align: center;
+}</code></pre>
+          </details>
+        </div>
+
+        <div class="exercise">
+          <h4>Exercício 2: Crie um layout flex</h4>
+          <p>Crie um container com 3 itens lado a lado.</p>
+          <details>
+            <summary>Ver resposta</summary>
+            <pre><code>.container {
+  display: flex;
+  gap: 20px;
+}
+
+.item {
+  flex: 1;
+  padding: 20px;
+  background: lightgray;
+}</code></pre>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 Programação Descomplicada</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
